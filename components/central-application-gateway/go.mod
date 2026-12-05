@@ -4,11 +4,11 @@ go 1.21
 
 require (
 	github.com/gorilla/mux v1.8.1
-	github.com/oklog/run v1.1.0
+	github.com/oklog/run v1.2.0
 	github.com/patrickmn/go-cache v2.1.0+incompatible
-	github.com/stretchr/testify v1.8.4
-	go.uber.org/zap v1.27.0
-	k8s.io/api v0.27.4
+	github.com/stretchr/testify v1.12.1
+	go.uber.org/zap v1.28.0
+	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.27.4
 	k8s.io/client-go v0.27.4
 )
@@ -60,7 +60,7 @@ require (
 
 replace (
 	golang.org/x/crypto => golang.org/x/crypto v0.16.0
-	golang.org/x/net => golang.org/x/net v0.19.0
-	golang.org/x/sys => golang.org/x/sys v0.15.0
-	golang.org/x/text => golang.org/x/text v0.14.0
+	golang.org/x/net => golang.org/x/net v0.63.0
+	golang.org/x/sys => golang.org/x/sys v0.50.0
+	golang.org/x/text => golang.org/x/text v0.44.0
 )
